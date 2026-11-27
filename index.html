@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Александр и Марина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#141414; --text:#f2f2f2; --muted:#b8b8b8;
+    --accent:#d4af37; --line:#2c2c2c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--text);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    line-height:1.6;font-weight:300}
+  .wrap{max-width:820px;margin:0 auto;padding:0 22px}
+  a{color:var(--accent);text-decoration:none}
+  .mono{font-feature-settings:"tnum";}
+
+  /* Обложка */
+  header{position:relative;min-height:100vh;display:flex;align-items:center;
+    background:radial-gradient(1200px 600px at 20% 0%,#1d1d1d 0%,var(--bg) 55%)}
+  header .inner{padding:120px 0 80px;text-align:center}
+  .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;
+    color:var(--muted);margin-bottom:34px}
+  h1{font-family:'Playfair Display',serif;font-weight:700;
+    font-size:clamp(48px,9vw,128px);line-height:.95;letter-spacing:.01em}
+  h1 em{font-style:italic;color:var(--accent);font-weight:400}
+  .date{font-family:'Playfair Display',serif;font-size:clamp(20px,3vw,30px);
+    margin-top:26px;letter-spacing:.06em}
+  .date .num{display:inline-block;margin:0 6px}
+  .scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);
+    font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
+
+  /* Секции */
+  section{padding:96px 0}
+  .eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:22px;font-weight:500}
+  h2{font-family:'Playfair Display',serif;font-weight:700;
+    font-size:clamp(28px,4.5vw,48px);line-height:1.1;margin-bottom:30px}
+  .lead{font-size:clamp(16px,2.2vw,20px);color:var(--muted);max-width:560px;
+    line-height:1.7}
+  .quote{font-family:'Playfair Display',serif;font-style:italic;
+    font-size:clamp(24px,4vw,40px);line-height:1.35;max-width:640px;
+    color:#e8e8e8}
+  .quote span{color:var(--accent)}
+
+  /* План дня */
+  .timeline{max-width:640px;border-top:1px solid var(--line)}
+  .tl{display:flex;gap:28px;padding:26px 0;border-bottom:1px solid var(--line);
+    align-items:baseline}
+  .tl .t{font-family:'Playfair Display',serif;font-size:20px;color:var(--accent);
+    min-width:72px;letter-spacing:.02em}
+  .tl .d{font-size:17px;color:#dcdcdc}
+  .tl .d small{display:block;color:var(--muted);font-size:13px;margin-top:4px;
+    line-height:1.5}
+
+  /* Карточки */
+  .cards{display:grid;gap:22px}
+  .card{border:1px solid var(--line);padding:34px 32px;background:#1a1a1a}
+  .card h3{font-family:'Playfair Display',serif;font-size:24px;
+    margin-bottom:14px;letter-spacing:.02em}
+  .card p{color:#d8d8d8;font-size:16px;line-height:1.7}
+  .card .note{display:block;margin-top:14px;font-size:14px;color:var(--muted);
+    font-style:italic}
+
+  /* Чат */
+  .cta{text-align:center;padding:110px 0}
+  .cta h2{font-size:clamp(32px,5.5vw,56px)}
+  .btn{display:inline-block;margin-top:30px;padding:16px 42px;
+    border:1px solid var(--accent);color:var(--accent);
+    font-size:14px;letter-spacing:.18em;text-transform:uppercase;
+    font-weight:500;transition:background .2s,color .2s}
+  .btn:hover{background:var(--accent);color:#141414}
+
+  footer{padding:46px 0 56px;border-top:1px solid var(--line);
+    text-align:center;color:var(--muted);font-size:13px;letter-spacing:.1em}
+
+  @media (max-width:520px){
+    header .inner{padding:70px 0 50px}
+    .tl{gap:16px;padding:20px 0}
+    .tl .t{font-size:17px;min-width:60px}
+    .card{padding:24px 20px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="inner">
+      <p class="kicker">Приглашение на бракосочетание</p>
+      <h1>Александр<br>и <em>Марина</em></h1>
+      <p class="date"><span class="num">16.07.27</span></p>
+    </div>
+  </div>
+  <p class="scroll-hint">Листайте</p>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Слова</p>
+    <p class="quote">Это так странно и одновременно удивительно,<br>
+      когда среди миллиона людей вы находите <span>друг друга</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">16 июля 2027</p>
+    <h2>Приглашаем разделить этот день</h2>
+    <p class="lead" style="margin-bottom:18px">Приглашаем посетить наше бракосочетание — ждём, чтобы вместе разделить радость этого дня.</p>
+    <p class="lead">С большой радостью ждём вас на нашем первом семейном празднике. Поддержите нас улыбками и объятиями — и красивыми нарядами в палитре торжества.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">План дня</p>
+    <div class="timeline">
+      <div class="tl">
+        <div class="t">12:00</div>
+        <div class="d">Сбор гостей<small>Ваши улыбки и хорошее настроение пригодятся за бокалом игристого</small></div>
+      </div>
+      <div class="tl">
+        <div class="t">14:00</div>
+        <div class="d">Церемония бракосочетания<small>Самый трогательный момент этого дня — полный любви и искренности</small></div>
+      </div>
+      <div class="tl">
+        <div class="t">15:00</div>
+        <div class="d">Фотосессия и катания<small>Запечатлим памятные моменты на фотографиях</small></div>
+      </div>
+      <div class="tl">
+        <div class="t">18:00</div>
+        <div class="d">Праздничный ужин<small>Танцы, веселье и чудесная атмосфера</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Детали</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Подарки</h3>
+        <p>Нам бы хотелось, чтобы в этот день сердца были лёгкими, души — открытыми, настроение — праздничным, а подарки — упакованными в конверты.</p>
+        <p class="note">Подарки для молодой семьи, желательно в конвертах.</p>
+      </div>
+      <div class="card">
+        <h3>Пожелание</h3>
+        <p>Обратите внимание: формат мероприятия не предполагает детской площадки и аниматоров. Пожалуйста, позаботьтесь о том, чтобы провести этот вечер без детей.</p>
+      </div>
+      <div class="card">
+        <h3>Чат для гостей</h3>
+        <p>Мы создали чат нашего праздника — там можно узнать дополнительную информацию, поделиться фотографиями и видео в день свадьбы и после неё.</p>
+        <p class="note">Ссылка на чат появится здесь после создания чата.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>До встречи 16.07.27</h2>
+    <p class="lead" style="margin:0 auto">Ждём вас — с улыбками, объятиями и красивыми нарядами.</p>
+    <a class="btn" href="#" onclick="return false;">Чат для гостей</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Александр и Марина &nbsp;·&nbsp; 16.07.27
+  </div>
+</footer>
+
+</body>
+</html>
